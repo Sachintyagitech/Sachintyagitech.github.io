@@ -1,35 +1,136 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Games</title><link rel="stylesheet" href="style.css"></head><body><div class="wrap">
-<h1 id="dev">Games</h1><p class="muted">Free, fun puzzle games for Android.</p><div id="apps"></div>
-<footer class="muted"><a href="privacy.html">Privacy Policy</a> · Contact: <span id="mail"></span></footer></div>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Puzzle Verse - Relaxing Puzzle Games for Android</title>
+<meta name="description" content="Puzzle Verse brings 5 relaxing puzzle games together in one free app: Color Sort, Screw Sort, Block Puzzle, Arrow Escape and Tile Match. Daily rewards, works offline.">
+<meta property="og:title" content="Puzzle Verse - Relaxing Puzzle Games for Android">
+<meta property="og:description" content="5 puzzle games in one free app. Daily challenge, daily rewards and a lucky spin wheel. Works offline.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#161c4a">
+<style>
+:root{
+  --bg1:#161c4a; --bg2:#3b1a6e; --card:rgba(255,255,255,.08); --line:rgba(255,255,255,.16);
+  --text:#ffffff; --muted:#cfd2f5; --accent:#ffc83d; --green:#22b573;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; color:var(--text); line-height:1.6;
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;
+  background:var(--bg1) linear-gradient(180deg,var(--bg1) 0%,var(--bg2) 100%) fixed; min-height:100vh;
+}
+.wrap{max-width:860px; margin:0 auto; padding:32px 16px 48px}
+a{color:var(--accent)}
+.hero{text-align:center; padding:12px 0 8px}
+.hero img{width:112px; height:112px; border-radius:26px; box-shadow:0 10px 30px rgba(0,0,0,.4)}
+h1{font-size:clamp(2rem,6vw,3rem); margin:16px 0 4px; font-weight:900; letter-spacing:-.5px}
+.tag{font-size:1.15rem; color:var(--accent); font-weight:700; margin:0 0 6px}
+.lead{max-width:600px; margin:0 auto 20px; color:var(--muted)}
+.btn{
+  display:inline-block; background:var(--green); color:#fff; text-decoration:none; font-weight:800;
+  padding:14px 28px; border-radius:999px; font-size:1.05rem; box-shadow:0 6px 0 #14804f;
+}
+.btn:active{transform:translateY(3px); box-shadow:0 3px 0 #14804f}
+.soon{display:inline-block; padding:12px 24px; border:2px dashed var(--line); border-radius:999px; color:var(--muted); font-weight:700}
+section{margin-top:40px}
+h2{font-size:1.5rem; margin:0 0 14px}
+.grid{display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card); border:1px solid var(--line); border-radius:18px; padding:16px 18px}
+.card h3{margin:0 0 4px; font-size:1.1rem}
+.card p{margin:0; color:var(--muted); font-size:.97rem}
+ul{margin:0; padding-left:20px}
+li{margin:6px 0}
+.note{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 18px; color:var(--muted); font-size:.95rem}
+footer{margin-top:44px; padding-top:20px; border-top:1px solid var(--line); text-align:center; color:var(--muted); font-size:.95rem}
+footer a{margin:0 4px}
+.sr{position:absolute; left:-9999px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <img src="icon.png" alt="Puzzle Verse app icon" onerror="this.style.display='none'">
+  <h1>Puzzle Verse</h1>
+  <p class="tag">5 puzzle games. 1 free app.</p>
+  <p class="lead">Puzzle Verse brings relaxing puzzle games together in one app. Play at your own pace, solve short levels, and come back every day for new rewards.</p>
+  <div id="cta"><a class="btn" rel="noopener" href="https://play.google.com/store/apps/details?id=com.shreebhumi.puzzleverse">Get it on Google Play</a></div>
+</header>
+
+<section aria-labelledby="games">
+  <h2 id="games">5 games inside</h2>
+  <div class="grid">
+    <div class="card"><h3>Color Sort</h3><p>Sort colors into the right place and clear each level.</p></div>
+    <div class="card"><h3>Screw Sort</h3><p>Unscrew colorful bolts in the right order and fill the matching boxes. Use the holding slots carefully, because if they all fill up, the level is over.</p></div>
+    <div class="card"><h3>Block Puzzle</h3><p>Drag shapes onto a 10x10 grid and clear full rows and columns. Chain clears for combos and a higher score.</p></div>
+    <div class="card"><h3>Arrow Escape</h3><p>Tap each arrow to slide it off the board. Plan the order, because a blocked arrow costs you a life.</p></div>
+    <div class="card"><h3>Tile Match</h3><p>Pick tiles from the pile and match three of the same kind. Keep an eye on the tray, because it only holds seven.</p></div>
+  </div>
+</section>
+
+<section aria-labelledby="features">
+  <h2 id="features">Features</h2>
+  <ul>
+    <li>Hundreds of levels that slowly get harder</li>
+    <li>Undo, hint and booster tools when you are stuck</li>
+    <li>Daily Challenge: a new special puzzle every day</li>
+    <li>Daily Reward Streak: log in each day for more coins</li>
+    <li>Lucky Spin Wheel: spin for free virtual coins</li>
+    <li>Smooth animations, satisfying sounds and optional vibration</li>
+    <li>Light on storage, works offline, with no sign-up needed</li>
+  </ul>
+</section>
+
+<section aria-labelledby="tips">
+  <h2 id="tips">Quick tips</h2>
+  <ul>
+    <li><strong>Screw Sort:</strong> tap a screw to unscrew it. If a box of the same color is ready, the screw goes straight in. If not, it waits in a holding slot.</li>
+    <li><strong>Block Puzzle:</strong> shapes cannot be rotated, so think about where each one fits before you drop it.</li>
+    <li><strong>Arrow Escape:</strong> look for arrows with a clear path first, then work toward the crowded ones.</li>
+    <li><strong>Tile Match:</strong> only tiles with nothing on top can be picked.</li>
+  </ul>
+</section>
+
+<section>
+  <p class="note">Coins and rewards in the app are virtual and have no real-world value. The app contains ads, and you can watch an optional ad to get hints or extra rewards. New puzzle games are added over time.</p>
+</section>
+
+<footer>
+  <div><a href="privacy.html">Privacy Policy</a> &middot; Contact: <span id="mail">&nbsp;</span></div>
+  <div style="margin-top:6px">&copy; <span id="yr"></span> <span id="dev">Puzzle Verse</span></div>
+</footer>
+
+</div>
+
 <script>
-fetch('site.json').then(r=>r.json()).then(s=>{document.getElementById('dev').textContent=s.developerName+' Games';document.title=s.developerName+' Games';
-document.getElementById('mail').textContent=s.email;document.getElementById('apps').innerHTML=s.apps.map(a=>`<div class="card"><h2>${a.name}</h2>`+
-(a.playUrl?`<a class="btn" href="${a.playUrl}">Get it on Google Play</a>`:`<p class="muted">Puzzle Verse brings relaxing puzzle games together in one app. Play at your own pace, solve short levels, and come back every day for new rewards.
-
-5 GAMES INSIDE
-• Color Sort: sort colors into the right place and clear each level.
-• Screw Sort: unscrew colorful bolts in the right order and fill the matching boxes. Use the holding slots carefully, because if they all fill up, the level is over.
-• Block Puzzle: drag shapes onto a 10x10 grid and clear full rows and columns. Chain clears for combos and a higher score.
-• Arrow Escape: tap each arrow to slide it off the board. Plan the order, because a blocked arrow costs you a life.
-• Tile Match: pick tiles from the pile and match three of the same kind. Keep an eye on the tray, because it only holds seven.
-
-FEATURES
-• Hundreds of levels that slowly get harder
-• Undo, hint and booster tools when you are stuck
-• Daily Challenge: a new special puzzle every day
-• Daily Reward Streak: log in each day for more coins
-• Lucky Spin Wheel: spin for free virtual coins
-• Smooth animations, satisfying sounds and optional vibration
-• Light on storage, works offline, with no sign-up needed
-
-QUICK TIPS
-• Screw Sort: tap a screw to unscrew it. If a box of the same color is ready, the screw goes straight in. If not, it waits in a holding slot.
-• Block Puzzle: shapes cannot be rotated, so think about where each one fits before you drop it.
-• Arrow Escape: look for arrows with a clear path first, then work toward the crowded ones.
-• Tile Match: only tiles with nothing on top can be picked.
-
-Coins and rewards in the app are virtual and have no real-world value. The app contains ads, and you can watch an optional ad to get hints or extra rewards.
-
-New puzzle games are added over time. Download Puzzle Verse and enjoy a calm, brain-training break any time.</p>`)+`</div>`).join('')});
-</script></body></html>
+(function(){
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  fetch('site.json', {cache:'no-cache'}).then(function(r){return r.json();}).then(function(s){
+    if (s.developerName) document.getElementById('dev').textContent = s.developerName;
+    if (s.email) {
+      var m = document.getElementById('mail');
+      m.textContent = '';
+      var a = document.createElement('a');
+      a.href = 'mailto:' + s.email;
+      a.textContent = s.email;
+      m.appendChild(a);
+    }
+    var apps = Array.isArray(s.apps) ? s.apps : [];
+    var app = apps.filter(function(x){return /puzzle\s*verse/i.test(x.name || '');})[0] || apps[0];
+    if (app && app.playUrl && /^https:\/\//.test(app.playUrl)) {
+      var cta = document.getElementById('cta');
+      cta.textContent = '';
+      var b = document.createElement('a');
+      b.className = 'btn';
+      b.href = app.playUrl;
+      b.rel = 'noopener';
+      b.textContent = 'Get it on Google Play';
+      cta.appendChild(b);
+    }
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>
