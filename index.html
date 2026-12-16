@@ -5,5 +5,31 @@
 <script>
 fetch('site.json').then(r=>r.json()).then(s=>{document.getElementById('dev').textContent=s.developerName+' Games';document.title=s.developerName+' Games';
 document.getElementById('mail').textContent=s.email;document.getElementById('apps').innerHTML=s.apps.map(a=>`<div class="card"><h2>${a.name}</h2>`+
-(a.playUrl?`<a class="btn" href="${a.playUrl}">Get it on Google Play</a>`:`<p class="muted">Coming soon on Google Play</p>`)+`</div>`).join('')});
+(a.playUrl?`<a class="btn" href="${a.playUrl}">Get it on Google Play</a>`:`<p class="muted">Puzzle Verse brings relaxing puzzle games together in one app. Play at your own pace, solve short levels, and come back every day for new rewards.
+
+5 GAMES INSIDE
+• Color Sort: sort colors into the right place and clear each level.
+• Screw Sort: unscrew colorful bolts in the right order and fill the matching boxes. Use the holding slots carefully, because if they all fill up, the level is over.
+• Block Puzzle: drag shapes onto a 10x10 grid and clear full rows and columns. Chain clears for combos and a higher score.
+• Arrow Escape: tap each arrow to slide it off the board. Plan the order, because a blocked arrow costs you a life.
+• Tile Match: pick tiles from the pile and match three of the same kind. Keep an eye on the tray, because it only holds seven.
+
+FEATURES
+• Hundreds of levels that slowly get harder
+• Undo, hint and booster tools when you are stuck
+• Daily Challenge: a new special puzzle every day
+• Daily Reward Streak: log in each day for more coins
+• Lucky Spin Wheel: spin for free virtual coins
+• Smooth animations, satisfying sounds and optional vibration
+• Light on storage, works offline, with no sign-up needed
+
+QUICK TIPS
+• Screw Sort: tap a screw to unscrew it. If a box of the same color is ready, the screw goes straight in. If not, it waits in a holding slot.
+• Block Puzzle: shapes cannot be rotated, so think about where each one fits before you drop it.
+• Arrow Escape: look for arrows with a clear path first, then work toward the crowded ones.
+• Tile Match: only tiles with nothing on top can be picked.
+
+Coins and rewards in the app are virtual and have no real-world value. The app contains ads, and you can watch an optional ad to get hints or extra rewards.
+
+New puzzle games are added over time. Download Puzzle Verse and enjoy a calm, brain-training break any time.</p>`)+`</div>`).join('')});
 </script></body></html>
